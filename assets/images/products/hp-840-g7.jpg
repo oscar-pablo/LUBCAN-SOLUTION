@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c2541"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="360" height="280" rx="16" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <g transform="translate(40, 10)">
+    <path d="M40 180 L280 180 L250 80 L70 80 Z" fill="#334155" stroke="#64748b" stroke-width="4"/><path d="M20 180 L300 180 L290 200 L30 200 Z" fill="#1e293b"/><rect x="80" y="90" width="160" height="80" fill="#0f172a" rx="4"/><circle cx="160" cy="130" r="14" fill="#38bdf8" opacity="0.8"/>
+  </g>
+  <rect x="35" y="35" width="85" height="24" rx="6" fill="#f97316" opacity="0.95"/>
+  <text x="77" y="51" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Core i7 | 16GB</text>
+  <text x="365" y="52" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="end">HP</text>
+  <text x="200" y="280" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" text-anchor="middle">HP EliteBook 840 G7</text>
+</svg>
